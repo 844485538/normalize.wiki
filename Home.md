@@ -9,9 +9,13 @@
 
 ## 示例工程说明
 
-* RESTFUL API 示例
-* MyBatis Plus 示例
-* Redis 示例
-* RabbitMQ 示例
-* MQTT 示例
-* 定时任务示例
+此工程下载后可直接使用：
+1. 删除示例的Controller、Service、Mapper
+2. 修改Pom中的artifactId、name、description
+3. 修改根目录名称
+4. 修改Application类名
+5. 修改其他个性配置，如MySQL数据库连接
+
+### 目录说明
+
+### 工具类说明
