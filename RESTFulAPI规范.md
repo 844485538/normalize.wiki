@@ -14,3 +14,5 @@ PUT、DELETE 可用 POST 替代。**GET 不可用于修改数据**。
 ## 统一接口返回对象
 
 所有接口需返回同一个类对象。
+
+[返回值对象](https://github.com/844485538/normalize/blob/main/RESTful-API%E7%A4%BA%E4%BE%8B/ResponseTemplate.java)
