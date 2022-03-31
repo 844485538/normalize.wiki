@@ -13,6 +13,8 @@ PUT、DELETE 可用 POST 替代。**GET 不可用于修改数据**。
 
 ## 统一接口返回对象
 
-所有接口需返回同一个类对象。
+所有接口需返回同一个类对象，使用FastJSON对对象进行解析。
 
-[返回值对象](https://github.com/844485538/normalize/blob/main/RESTful-API%E7%A4%BA%E4%BE%8B/ResponseTemplate.java)
+此对象可放入工程内直接使用，需引入FastJSON，如无需使用FastJSON删除注解@JSONType(orders = { "code", "message", "data"})即可。此注解只用于定义属性在返回值中的顺序。
+
+[返回值对象跳转](https://github.com/844485538/normalize/blob/main/RESTful-API%E7%A4%BA%E4%BE%8B/ResponseTemplate.java)
