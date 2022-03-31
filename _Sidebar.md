@@ -1,5 +1,8 @@
-## Java编程规约
+## Java编程规范
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [编程规范](https://github.com/844485538/normalize/wiki/编程规范)
+* [异常处理与日志规范](https://github.com/844485538/normalize/wiki/异常处理与日志规范)
+* [RESTFul API规范](https://github.com/844485538/normalize/wiki/RESTFul API规范)
+* [数据库规范](https://github.com/844485538/normalize/wiki/数据库规范)
+* [项目框架搭建规范](https://github.com/844485538/normalize/wiki/项目框架搭建规范)
 
