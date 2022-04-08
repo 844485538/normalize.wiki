@@ -9,6 +9,6 @@
 
 ## 示例工程
 
-- redis-template-demo Redis使用模板
-- rest-template-demo HTTP接口调用模板
-- auth-code 验证码生产模板
+* [Redis使用模板](https://github.com/844485538/normalize/tree/main/redis-template-demo)
+* [HTTP接口调用模板](https://github.com/844485538/normalize/tree/main/rest-template-demo)
+* [auth-code](https://github.com/844485538/normalize/tree/main/auth-code)
